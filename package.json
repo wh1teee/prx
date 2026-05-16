@@ -1,0 +1,52 @@
+{
+  "name": "@wh1teee/prx",
+  "version": "0.1.0",
+  "description": "Blocking GitHub PR watch, gate, and triage CLI for humans and AI agents",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@11.1.2+sha512.415a1cc25974731e75455c1468371be74c5aa5fb7621b50d4056d222451609f11412f23fd602e6169f1e060466641f798597e1be961a10688836a67b16569499",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wh1teee/prx.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wh1teee/prx/issues"
+  },
+  "homepage": "https://github.com/wh1teee/prx#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "bin": {
+    "prx": "./bin/prx.cjs"
+  },
+  "files": [
+    "README.md",
+    "CHANGELOG.md",
+    "bin",
+    "dist"
+  ],
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "keywords": [
+    "github",
+    "pull-request",
+    "cli",
+    "automation",
+    "ai-agent",
+    "coderabbit",
+    "review"
+  ],
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "ci": "pnpm test && pnpm build && pnpm pack --dry-run",
+    "pack:dry-run": "pnpm run build && pnpm pack --dry-run",
+    "prepack": "pnpm run build",
+    "test": "node --import tsx --test src/*.test.ts"
+  }
+}

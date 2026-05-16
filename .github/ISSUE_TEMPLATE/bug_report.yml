@@ -1,0 +1,26 @@
+name: Bug report
+description: Report an issue in prx
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command
+      description: Exact command that failed
+      placeholder: prx watch 123 --json
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: stdout/stderr and exit code
+    validations:
+      required: true
