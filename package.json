@@ -38,7 +38,7 @@
     "review"
   ],
   "devDependencies": {
-    "@types/node": "^25.5.0",
+    "@types/node": "^25.9.3",
     "tsx": "^4.20.6",
     "typescript": "^5.9.3"
   },
